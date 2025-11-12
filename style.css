@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: white;
+  position: relative;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1db954;
+  padding: 15px 25px;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  margin: 0 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav .brand img {
+  height: 40px;
+}
+
+.login button {
+  background: white;
+  color: #1db954;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.login button:hover {
+  background-color: #f0f0f0;
+}
+
+/* User info styles */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info span {
+  font-weight: bold;
+}
+
+.user-info button {
+  background: #ff4444;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.user-info button:hover {
+  background: #cc3333;
+}
+
+.logout h3 {
+  background: white;
+  color: #1db954;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.container {
+  padding: 20px;
+  margin-top: 5%;
+  height: 120vh;
+}
+
+.songlist h1 {
+  margin-bottom: 20px;
+}
+
+.songContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.songItem {
+  display: flex;
+  align-items: center;
+  background-color: #282828;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.songItem img {
+  height: 50px;
+  width: 50px;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.songName {
+  flex: 1;
+}
+
+.songlistplay {
+  margin-left: auto;
+}
+
+.bottom {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #282828;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#myProgressBar {
+  width: 40%;
+}
+
+.icons i {
+  margin: 0 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.icons i:hover {
+  color: #1db954;
+}
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Auth required styles */
+.auth-required {
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 50px;
+}
+
+.auth-required h2 {
+  margin-bottom: 20px;
+  color: #1db954;
+}
+
+.auth-required p {
+  margin-bottom: 30px;
+  color: #888;
+}
+
+.auth-required button {
+  background-color: #1db954;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+.auth-required button:hover {
+  background-color: #1ed760;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+  background-color: #282828;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.modal h2 {
+  margin-bottom: 20px;
+  color: #1db954;
+}
+
+.modal input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #404040;
+  color: white;
+  font-size: 16px;
+}
+.music>button {
+  background-color: #1db954;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.modal input:focus {
+  outline: 2px solid #1db954;
+}
+.box{
+  height: 100vh;
+  margin: 10%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+.about>p{
+  color: #f0f0f0;
+}
+.modal button {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0 10px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #1db954;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background-color: #1ed760;
+}
+
+.modal .close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+}
+
+.modal .close:hover {
+  color: white;
+}
+
+.modal .switch-form {
+  color: #1db954;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 15px;
+}
+
+.modal .switch-form:hover {
+  color: #1ed760;
+}
+
+.error-message {
+  color: #ff4444;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.success-message {
+  color: #1db954;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+
